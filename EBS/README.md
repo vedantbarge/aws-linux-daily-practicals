@@ -80,4 +80,39 @@ Screenshots are available in the `screenshots` folder.
 
 ---
 
-More EBS practicals will be added as I continue learning and practising AWS storage management.
+# Day 3 – AWS EBS Snapshot Practical
+
+Today I learned about EBS snapshots and how to use them for backup and recovery. I also practiced copying snapshots between AWS regions and sharing them with another AWS account.
+
+## Practical Tasks
+
+1. Created a snapshot from an existing EBS volume.
+2. Checked the snapshot status after creation.
+3. Copied the snapshot from one AWS region to another region.
+4. Shared the snapshot with another AWS account by updating snapshot permissions.
+5. Checked the shared snapshot from the receiving account.
+
+## What I Learned
+
+- How to create and manage EBS snapshots.
+- How to copy snapshots across different AWS regions.
+- How to share snapshots between different AWS accounts.
+- How snapshots can help with backup and disaster recovery.
+
+## Use Cases
+
+- Taking backups of important data.
+- Recovering data when a volume is deleted or damaged.
+- Maintaining backups in another AWS region.
+- Sharing backups between AWS accounts.
+
+## Screenshots
+
+- EBS snapshot creation
+- Snapshot completed status
+- Cross-region snapshot copy
+- Snapshot visible in the second AWS account
+
+## Conclusion
+
+Today I got practical knowledge of EBS snapshot management, cross-region copying, and cross-account sharing. These features are useful for data protection and disaster recovery in AWS.
