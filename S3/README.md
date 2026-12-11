@@ -21,8 +21,6 @@ Successfully completed basic S3 bucket operations, file access, pre-signed URLs,
 
 # AWS S3 – Day 2
 
-# AWS S3 Practicals
-
 ## 1. Static Website Hosting
 - Created an S3 bucket.
 - Uploaded website files (HTML, CSS and JavaScript).
