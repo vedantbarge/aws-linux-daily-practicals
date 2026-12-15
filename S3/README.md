@@ -63,8 +63,24 @@ Today I practiced working with AWS S3 from a Linux EC2 instance using AWS CLI. I
 - `aws s3 mv` – Move files.
 - `aws s3 rm` – Delete files.
 
-## What I Learned
-I got practical experience managing S3 through the Linux terminal. I also understood the difference between copying, moving, syncing and deleting files using AWS CLI.
+  ## 4. S3 Lifecycle Rules
+
+- Created an S3 Lifecycle rule to manage objects automatically.
+- Configured rules to move older files to a different storage class.
+- Practiced automatic deletion of objects after a specified number of days.
+- Understood how lifecycle rules help reduce storage costs.
+
+## 5. S3 Storage Classes
+
+Learned about different S3 storage classes and their uses:
+
+- **S3 Standard:** For frequently accessed files.
+- **S3 Standard-IA:** For files accessed less frequently.
+- **S3 One Zone-IA:** For less frequently accessed files stored in a single Availability Zone.
+- **S3 Intelligent-Tiering:** Automatically moves files between access tiers based on usage.
+- **S3 Glacier Flexible Retrieval:** For long-term storage where retrieval can take some time.
+- **S3 Glacier Deep Archive:** For long-term backup and rarely accessed data.
+
 
 ## Tools Used
 - AWS S3
